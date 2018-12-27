@@ -35,7 +35,7 @@ images: {
     }
 }, 
 ```
-4. Define who the operator counters and who counters the operator in
+4. Define who the operator counters and who counters the operator in r6-operator-counters/docs/json/r6OperatorCounters.json
 ```
 {
     "id": "107",
