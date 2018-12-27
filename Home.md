@@ -11,6 +11,9 @@
   * Unit tests + linting (included in pipeline too)
   * Remove tech debt
 
+### How tos
+[[Add a new operator|How-to:-Add-a-new-operator]]
+
 ***
 ### Useful links
 * https://www.reddit.com/r/Rainbow6/wiki/assets
